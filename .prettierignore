@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Generated files
+package-lock.json
+coverage/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Unsupported templates and SQL
+*.ejs
+*.sql
