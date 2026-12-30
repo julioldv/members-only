@@ -18,5 +18,8 @@
     "url": "https://github.com/julioldv/members-only/issues"
   },
   "homepage": "https://github.com/julioldv/members-only#readme",
-  "private": true
+  "private": true,
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
 }
