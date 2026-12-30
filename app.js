@@ -2,6 +2,7 @@ import express from 'express';
 import path from 'node:path';
 
 import { indexRouter } from './routes/indexRouter.js';
+import { authRouter } from './routes/authRouter.js';
 
 const app = express();
 
@@ -11,13 +12,15 @@ app.set('view engine', 'ejs');
 app.use(express.static(path.join(import.meta.dirname, 'public')));
 app.use(express.urlencoded({ extended: false }));
 
+//Routers
 app.use('/', indexRouter);
+app.use('/', authRouter);
+
 
 //Middlewares
 app.use((req, res) => {
     res.status(404).send('Page not found.');
 });
-
 
 //Error middleware
 app.use((err, req, res, next) => {
