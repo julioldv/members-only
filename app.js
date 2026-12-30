@@ -16,7 +16,6 @@ app.use(express.urlencoded({ extended: false }));
 app.use('/', indexRouter);
 app.use('/', authRouter);
 
-
 //Middlewares
 app.use((req, res) => {
     res.status(404).send('Page not found.');
@@ -36,8 +35,8 @@ app.use((err, req, res, next) => {
 const PORT = process.env.PORT ?? 3000;
 
 app.listen(PORT, (error) => {
-  if (error) {
-    throw error;
-  }
-  console.log(`Listening on port ${PORT}`);
+    if (error) {
+        throw error;
+    }
+    console.log(`Listening on port ${PORT}`);
 });

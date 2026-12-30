@@ -1,5 +1,5 @@
-function getSignUp(req,res){
-    res.render("sign-up");
+function getSignUp(req, res) {
+    res.render('sign-up');
 }
 
-export {getSignUp};
+export { getSignUp };

@@ -1,5 +1,5 @@
-function getIndex(req,res){
-    res.render("index");
+function getIndex(req, res) {
+    res.render('index');
 }
 
-export {getIndex};
+export { getIndex };

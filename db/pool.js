@@ -11,5 +11,4 @@ pool.on('error', (err) => {
     console.error('Unexpected database error:', err);
 });
 
-
 export { pool };
